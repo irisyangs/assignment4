@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JavaScript Problems</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div id="result"></div>
+
+        <script>
+            function count(array, value) {
+                let lessThanValue = 0;
+
+                for (let i = 0; i < array.length; i++) {
+                    if (array[i] < value) {
+                        lessThanValue += 1;
+                    }
+                }
+
+                return lessThanValue;
+            }
+            
+            function testCount() {
+                const array = [3, 55, 30, 28, 9, 12];
+                const value = 10;
+                const result = count(array, value);
+                document.getElementById("result").textContent = `Count of numbers less than ${value}: ${result}`;
+            }
+
+            testCount();
+        </script>
+    </body>
+</html>

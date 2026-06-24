@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JavaScript Problems</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div id="result"></div>
+
+        <script>
+            function string_to_numbered_list(name_string) {
+                const name_array = name_string.split(",");
+                const numbered_list = name_array.map(name => `<li>${name}</li>`).join("");
+                return `<ol>${numbered_list}</ol>`;
+            }
+            
+            const name_string = string_to_numbered_list("Pat, Chris, Marlon, Ferncroft, Assunta");
+            document.getElementById("result").innerHTML = name_string;
+        </script>
+    </body>
+</html>

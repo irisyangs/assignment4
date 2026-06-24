@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JavaScript Problems</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div id="result"></div>
+
+        <script>
+            const firstName = prompt("Problem 1: What is your first name?");
+            const lastName = prompt("Problem 1: What is your last name?");
+            alert(`Your name is ${firstName} ${lastName}`);
+
+            const numChildren = parseInt(prompt("Problem 1: How many children do you have?"), 10);
+            let childrenMessage;
+
+            if (numChildren === 0) {
+                childrenMessage = "You have no children.";
+            } else if (numChildren === 1) {
+                childrenMessage = "You have 1 child.";
+            } else {
+                childrenMessage = `You have ${numChildren} children.`;
+            }
+
+            document.getElementById("result").textContent = childrenMessage;
+        </script>
+    </body>
+</html>
